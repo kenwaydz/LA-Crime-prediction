@@ -1,0 +1,35 @@
+{
+    "AREA NAME": {
+        "0": "77th Street",
+        "1": "Central",
+        "2": "Devonshire",
+        "3": "Foothill",
+        "4": "Harbor",
+        "5": "Hollenbeck",
+        "6": "Hollywood",
+        "7": "Mission",
+        "8": "N Hollywood",
+        "9": "Newton",
+        "10": "Northeast",
+        "11": "Olympic",
+        "12": "Pacific",
+        "13": "Rampart",
+        "14": "Southeast",
+        "15": "Southwest",
+        "16": "Topanga",
+        "17": "Van Nuys",
+        "18": "West LA",
+        "19": "West Valley",
+        "20": "Wilshire"
+    },
+    "severity": {
+        "0": "Other",
+        "1": "Property",
+        "2": "Violent"
+    },
+    "Vict Sex": {
+        "0": "F",
+        "1": "M",
+        "2": "X"
+    }
+}

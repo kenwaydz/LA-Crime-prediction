@@ -1,0 +1,16 @@
+# Large dataset and database files
+Crime_Data_from_2020_to_Present.csv
+backend/crimes.db
+
+# Sensitive environment variables
+backend/.env
+
+# Python cache files
+__pycache__/
+*.pyc
+backend/__pycache__/
+backend/services/__pycache__/
+
+# Node/Frontend dependencies and cache
+frontend/node_modules/
+frontend/dist/
